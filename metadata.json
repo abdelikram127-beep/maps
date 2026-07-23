@@ -1,0 +1,6 @@
+{
+  "name": "دليل ألميريا GPS | Almería Guide",
+  "description": "تطبيق تفاعلي للاستكشاف والوصول المباشر عبر GPS إلى أشهر متاجر الملابس والمكياج والمولات والأماكن السياحية في ألميريا",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
