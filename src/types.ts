@@ -1,4 +1,14 @@
-export type CategoryId = 'all' | 'clothing' | 'makeup' | 'parapharmacy' | 'malls' | 'tourist';
+export type CategoryId =
+  | 'all'
+  | 'clothing'
+  | 'makeup'
+  | 'parapharmacy'
+  | 'malls'
+  | 'supermarkets'
+  | 'markets'
+  | 'tourist'
+  | 'restaurants'
+  | 'cafes';
 
 export interface Place {
   id: string;

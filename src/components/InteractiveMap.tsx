@@ -15,8 +15,12 @@ const CATEGORY_COLORS: Record<string, string> = {
   clothing: '#ec4899', // Pink
   makeup: '#a855f7', // Purple
   parapharmacy: '#10b981', // Emerald
-  malls: '#3b82f6', // Blue
-  tourist: '#f59e0b', // Amber
+  malls: '#2563eb', // Blue
+  supermarkets: '#d97706', // Amber/Orange
+  markets: '#0891b2', // Cyan/Teal
+  tourist: '#0284c7', // Sky
+  restaurants: '#f97316', // Orange
+  cafes: '#78350f', // Warm Coffee Brown
 };
 
 export const InteractiveMap: React.FC<InteractiveMapProps> = ({

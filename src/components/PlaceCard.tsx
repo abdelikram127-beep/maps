@@ -31,11 +31,15 @@ interface PlaceCardProps {
 }
 
 const CATEGORY_BADGES: Record<string, { label: string; bg: string; text: string; border: string }> = {
-  clothing: { label: '🛍️ متاجر الملابس', bg: 'bg-pink-50', text: 'text-pink-700', border: 'border-pink-200' },
+  clothing: { label: '👗 متاجر الملابس', bg: 'bg-pink-50', text: 'text-pink-700', border: 'border-pink-200' },
   makeup: { label: '💄 مكياج وعطور', bg: 'bg-purple-50', text: 'text-purple-700', border: 'border-purple-200' },
   parapharmacy: { label: '💊 بارافارماسي', bg: 'bg-emerald-50', text: 'text-emerald-700', border: 'border-emerald-200' },
   malls: { label: '🏬 مول تجاري', bg: 'bg-blue-50', text: 'text-blue-700', border: 'border-blue-200' },
-  tourist: { label: '🏛️ مكان سياحي', bg: 'bg-amber-50', text: 'text-amber-800', border: 'border-amber-200' },
+  supermarkets: { label: '🛒 سوبرماركت', bg: 'bg-amber-50', text: 'text-amber-800', border: 'border-amber-200' },
+  markets: { label: '🧺 سوق أسبوعي', bg: 'bg-cyan-50', text: 'text-cyan-800', border: 'border-cyan-200' },
+  tourist: { label: '🏛️ مكان سياحي', bg: 'bg-sky-50', text: 'text-sky-800', border: 'border-sky-200' },
+  restaurants: { label: '🍽️ مطعم', bg: 'bg-orange-50', text: 'text-orange-800', border: 'border-orange-200' },
+  cafes: { label: '☕ مقهى', bg: 'bg-stone-100', text: 'text-stone-800', border: 'border-stone-300' },
 };
 
 export const PlaceCard: React.FC<PlaceCardProps> = ({

@@ -1,7 +1,7 @@
 import React from 'react';
 import { CategoryId } from '../types';
 import { CATEGORIES } from '../data/places';
-import { Compass, ShoppingBag, Sparkles, HeartPulse, Building2, Castle, Heart } from 'lucide-react';
+import { Compass, ShoppingBag, Sparkles, HeartPulse, Building2, Castle, Heart, ShoppingCart, Store, Utensils, Coffee } from 'lucide-react';
 
 interface CategoryNavProps {
   selectedCategory: CategoryId;
@@ -18,6 +18,10 @@ const CATEGORY_ICONS: Record<string, React.ReactNode> = {
   HeartPulse: <HeartPulse className="w-4 h-4" />,
   Building2: <Building2 className="w-4 h-4" />,
   Castle: <Castle className="w-4 h-4" />,
+  ShoppingCart: <ShoppingCart className="w-4 h-4" />,
+  Store: <Store className="w-4 h-4" />,
+  Utensils: <Utensils className="w-4 h-4" />,
+  Coffee: <Coffee className="w-4 h-4" />,
 };
 
 export const CategoryNav: React.FC<CategoryNavProps> = ({
